@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test Yechish Platformasi</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#/" aria-label="Bosh sahifa">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" role="img">
+            <path d="M5 4.8C5 3.8 5.8 3 6.8 3h10.4c1 0 1.8.8 1.8 1.8v14.4c0 1-.8 1.8-1.8 1.8H6.8c-1 0-1.8-.8-1.8-1.8V4.8Zm3 3.1h8M8 12h5.5M8 16.1h8" />
+          </svg>
+        </span>
+        <span>Test Yechish</span>
+      </a>
+      <nav class="nav" aria-label="Asosiy navigatsiya">
+        <a href="#/topics" data-nav="topics">Mavzular</a>
+        <a href="#/upload" data-nav="upload">Word fayl</a>
+        <a href="#/ai" data-nav="ai">AI test</a>
+        <a href="#/manage" data-nav="manage">Boshqarish</a>
+      </nav>
+      <div id="auth-status" class="auth-status" aria-live="polite"></div>
+    </header>
+
+    <main id="app" class="app-shell" aria-live="polite">
+      <section class="loading-page">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Yuklanmoqda...</p>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/docxParser.js"></script>
+    <script src="js/aiGenerator.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
